@@ -31,7 +31,3 @@ why something is the way it is.
 ## Repositories
 
 Our repositories are private while the studio finds its feet.
-
----
-
-*Frogs eat ants. We are aware of the tension.*
